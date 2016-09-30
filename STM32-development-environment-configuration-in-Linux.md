@@ -28,7 +28,7 @@
 ## 目的
 由于考虑到未来要在系统中集成机器视觉(OpenCV)和构建以ROS为核心的感知，规划和控制平台，需要在Linux下进行大量的协同开发工作。所以这里将原先飞控代码的开发环境从Win下的keil5转到Linux下的eclipse中。下面简单介绍一下开发环境，以作参考
 
-
+## 开发环境介绍
 宿主机：
 * 操作系统：Ubuntu 16.04 LTS Desktop AMD64
 * 集成开发环境：Eclipse IDE for C/C++ developers(neno)
@@ -40,3 +40,6 @@
 * MCU：STM32F103T8U6
 * JLink：V8
 * USB转串口：Silicon Labs CP2101
+
+## Eclipse构建的STM32集成开发环境结构
+![picture](.images/1.png)
