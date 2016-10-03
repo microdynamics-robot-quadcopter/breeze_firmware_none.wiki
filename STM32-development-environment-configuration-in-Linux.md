@@ -47,19 +47,13 @@
 ## GDB / GDB Server调试模型
 
 # 搭建步骤
-## 1. 安装eclipse IDE for C/C++ developers
-
-## 2. 安装交叉编译链arm-none-eabi-gcc
-
-## 3. 安装JLink驱动
-
-## 4. 安装GNU ARM Eclipse插件包
-
-## 5. 新建一个LED_Test工程并配置、编译
-
-## 6. 安装GDB调试插件--C/C++ GDB HardWare Debugging
-
-## 7. 设置Eclipse调试环境并调试
+#### 1. 安装eclipse IDE for C/C++ developers
+#### 2. 安装交叉编译链arm-none-eabi-gcc
+#### 3. 安装JLink驱动
+#### 4. 安装GNU ARM Eclipse插件包
+#### 5. 新建一个LED_Test工程并配置、编译
+#### 6. 安装GDB调试插件--C/C++ GDB HardWare Debugging
+#### 7. 设置Eclipse调试环境并调试
 
 # 详细的搭建过程步骤
 ## 1. 安装eclipse IDE for C/C++ developers
